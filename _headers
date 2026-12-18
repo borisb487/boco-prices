@@ -1,0 +1,7 @@
+# Let browsers keep the logo and icon for a week, so repeat visitors do not download them each time.
+/assets/*
+  Cache-Control: public, max-age=604800
+/icon.png
+  Cache-Control: public, max-age=604800
+/boco-vintage-logo.jpg
+  Cache-Control: public, max-age=604800
